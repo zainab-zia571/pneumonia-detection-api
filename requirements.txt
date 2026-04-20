@@ -8,3 +8,8 @@ matplotlib
 scikit-learn
 tqdm
 Pillow
+fastapi
+uvicorn[standard]
+torch
+pillow
+python-multipart

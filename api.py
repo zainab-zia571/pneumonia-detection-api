@@ -131,3 +131,10 @@ def predict_base64(payload: Base64Request):
 
     result = run_inference(image)
     return result
+
+if __name__ == "__main__":
+    import uvicorn
+    import os
+    
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run(app, host="0.0.0.0", port=port)
